@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- El título y la descripción salen en la pestaña y en la vista previa del enlace: no pongas aquí la sorpresa. -->
+<title>Rise Wave</title>
+<meta name="claude:search" content="Página de lanzamiento de un producto impreso en 3D. Al hacer scroll, una impresora construye una pieza capa por capa mientras aparecen mensajes y objetos flotantes. Termina con una carta que se abre con un clic. Fondo gris plomo, textos color arena y detalles rojo escarlata.">
+<meta name="description" content="Presentación de una nueva pieza impresa en 3D.">
+<meta property="og:title" content="Nuevo lanzamiento">
+<meta property="og:description" content="Presentación de una nueva pieza impresa en 3D.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2b2e31">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23e2c99b' d='M9 3h14v11l-5 6h-4l-5-6z'/%3E%3Cpath fill='%23ff2a0a' d='M13 23h6v6h-6z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<canvas id="escena" aria-hidden="true"></canvas>
+
+<header>
+  <!-- NOMBRE PROVISIONAL: cámbialo por el de tu emprendimiento -->
+  <strong>Rise Wave 3D</strong>
+  <span id="capas" aria-hidden="true"></span>
+</header>
+
+<main>
+  <!-- PISTAS: edita los textos con libertad. Van de menos a más evidentes. -->
+  <section><div class="texto">
+    <h1>Estamos por presentar nuestro proyecto más importante</h1>
+    <p>Imprimimos piezas en 3D todos los días, pero este es distinto. Queremos que seas de los primeros en conocerlo, y por eso, al final del recorrido hay un regalo para ti.</p>
+    <a class="boton" href="#pista-2">Ver la presentación</a>
+  </div></section>
+
+  <section id="pista-2"><div class="texto">
+    <h2>Una edición limitada a una sola unidad</h2>
+    <p>Es un diseño original, diseñado y fabricado por nuestra dupla creativa. No existe otro igual en el mercado y no se aceptan devoluciones.</p>
+  </div></section>
+
+  <section><div class="texto">
+    <h2>El plazo de producción es largo pero fructífero</h2>
+    <p>Se forma capa por capa y no hay manera de acelerarlo. Cada cierto tiempo recibimos imágenes del avance.</p>
+  </div></section>
+
+  <section><div class="texto">
+    <h2>Funciona las 24 horas, con especial actividad en la madrugada</h2>
+    <p>Ligero y compacto e incluye una alarma muy potente. Todavía no encontramos el botón de silencio.</p>
+  </div></section>
+
+  <section><div class="texto">
+    <h2>Buscamos personal para pruebas de campo</h2>
+    <p>Los dos puestos principales ya están cubiertos. Quedan vacantes para uso recreativo, creativo e incluso educativo. Tu perfil encaja perfecto.</p>
+  </div></section>
+
+  <section id="final"><div class="texto">
+    <h2>Abre tu carta para descubrir el regalo especial</h2>
+    <button class="boton" id="abrir" type="button">Abrir la carta</button>
+  </div></section>
+</main>
+
+<!-- MENSAJE DE LA CARTA: <br> separa los renglones -->
+<p id="mensaje" hidden>¡Van a ser<br>tíos!</p>
+<p id="lector" class="solo-lector" aria-live="assertive"></p>
+<button class="boton" id="repetir" type="button" hidden>Volver a cerrar la carta</button>
+
+<script src="js/three.min.js"></script>
+<script src="js/piezas.js"></script>
+<script src="js/escena.js"></script>
+</body>
+</html>
